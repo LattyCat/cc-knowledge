@@ -1,0 +1,2 @@
+# raw/ is READ-ONLY for the LLM. Drop source documents here.
+# The llm-wiki skill will never modify files under this directory.
